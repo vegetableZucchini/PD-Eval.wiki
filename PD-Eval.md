@@ -1,10 +1,10 @@
 Legend for PD Notes highlighting
-*** ≥ 1.2.0
-*** < 1.2.0
+![#c5f015](https://placehold.it/15/c5f015/000000?text=+) ≥ 1.2.0
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) < 1.2.0
 
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Green`
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Red`
 
-![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Red`
+![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Green`
 
 ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `Blue`
 
