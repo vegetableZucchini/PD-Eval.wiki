@@ -6,5 +6,5 @@ Legend for PD Notes highlighting
 
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Red`
 
-![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `#1589F0`
+![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `Blue`
 
