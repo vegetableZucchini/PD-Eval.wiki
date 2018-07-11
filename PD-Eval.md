@@ -1,4 +1,4 @@
-** Legend for PD Notes highlighting
+Legend for PD Notes highlighting
 *** ≥ 1.2.0
 *** < 1.2.0
 
