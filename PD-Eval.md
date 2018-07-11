@@ -1,5 +1,7 @@
 Legend for PD Notes highlighting
+
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) ≥ 1.2.0
+
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) < 1.2.0
 
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Red`
